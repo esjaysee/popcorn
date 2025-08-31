@@ -3,6 +3,8 @@
 <br/><br/>
 
 ### ✔️ Requirements
+- YT-DLP
+- YouTubeAPI v3
 - Powershell 5+
 - A movie library with the naming convention {Movie Title} ({Release Year}), example: Fall Guy (2024).
 <br/>
