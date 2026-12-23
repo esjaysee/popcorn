@@ -1,5 +1,5 @@
-> [!NOTE] A NEW VERSION IS AVAILABLE!!!
-> visit [https://github.com/esjaysee/popcorn2] the Popcorn 2 repo now.
+# NEW VERSION IS AVAILABLE!!!
+## visit [https://github.com/esjaysee/popcorn2] to check it out.
 
 
 # 🍿 POPCORN
