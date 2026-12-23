@@ -1,4 +1,4 @@
-# 🍿 Popcorn 2 
+# 🍿 Popcorn 
 
 **Dual-mode movie trailer grabber for Jellyfin 12+ and Radarr written in `Powershell` and powered by `yt-dlp`, `FFmpeg`, and `Deno`**
 
